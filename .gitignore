@@ -1,0 +1,16 @@
+# Build artifacts
+/build/
+/build-diag/
+
+# Session and tooling artifacts
+/session-workspace/
+/.github/modernize/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+*.swp
+.DS_Store
+Thumbs.db
